@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glimpse — Gizlilik Politikası</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0a0a0a;
+      color: #aaa;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .logo { color: #c9a84c; font-size: 26px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .updated { color: #555; font-size: 12px; margin-bottom: 24px; }
+    .intro { color: #aaa; margin-bottom: 28px; }
+    h2 { color: #fff; font-size: 17px; font-weight: 700; margin-top: 32px; margin-bottom: 10px; }
+    p { color: #aaa; margin-bottom: 10px; }
+    ul { list-style: none; margin-bottom: 10px; }
+    ul li { color: #aaa; padding: 2px 0 2px 12px; position: relative; }
+    ul li::before { content: "•"; position: absolute; left: 0; color: #c9a84c; }
+    strong { color: #fff; font-weight: 600; }
+    a { color: #c9a84c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    hr { border: none; border-top: 1px solid #1a1a1a; margin: 40px 0; }
+    .footer { color: #444; font-size: 12px; text-align: center; margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">Glimpse</div>
+    <h1 style="color:#fff; font-size:22px; font-weight:700; margin-bottom:8px;">Gizlilik Politikası</h1>
+    <p class="updated">Son güncelleme: Haziran 2026</p>
+
+    <p class="intro">
+      Glimpse ("uygulama", "biz") olarak kişisel verilerinizin korunmasına büyük önem veriyoruz.
+      Bu politika, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında hazırlanmıştır.
+    </p>
+
+    <h2>1. Veri Sorumlusu</h2>
+    <p>
+      Glimpse uygulaması, Türkiye'de faaliyet gösteren bir mobil uygulama olup kişisel verilerinizin
+      işlenmesinden sorumlu veri sorumlusudur. İletişim:
+      <a href="mailto:helloglimpseint@gmail.com">helloglimpseint@gmail.com</a>
+    </p>
+
+    <h2>2. Toplanan Kişisel Veriler</h2>
+    <p>Aşağıdaki veriler toplanmaktadır:</p>
+    <ul>
+      <li><strong>Kimlik verileri:</strong> Kullanıcı adı, doğum tarihi, cinsiyet</li>
+      <li><strong>İletişim verisi:</strong> E-posta adresi</li>
+      <li><strong>Konum verisi:</strong> Yaklaşık GPS konumu (±200 metre gizleme uygulanır)</li>
+      <li><strong>Görsel içerik:</strong> Paylaştığınız fotoğraflar (15 dakika sonra otomatik silinir)</li>
+      <li><strong>Mesajlaşma içeriği:</strong> Arkadaşlarınızla yaptığınız yazışmalar</li>
+      <li><strong>Cihaz verisi:</strong> Push bildirim token'ı</li>
+      <li><strong>Profil bilgileri:</strong> Şehir, eğitim, hobiler (isteğe bağlı)</li>
+    </ul>
+
+    <h2>3. Verilerin İşlenme Amaçları</h2>
+    <ul>
+      <li>Uygulamanın temel hizmetlerinin sunulması</li>
+      <li>Yakındaki kullanıcıların paylaşımlarının gösterilmesi</li>
+      <li>Kullanıcılar arası mesajlaşma altyapısının sağlanması</li>
+      <li>İçerik güvenliği ve moderasyon</li>
+      <li>Yasal yükümlülüklerin yerine getirilmesi</li>
+    </ul>
+
+    <h2>4. Konum Verisi ve Gizlilik</h2>
+    <p>
+      Gerçek GPS konumunuz hiçbir zaman diğer kullanıcılara gösterilmez. Tüm paylaşımlar
+      150-200 metre rastgele kaydırılarak ("geo-fuzzing") korunur. Konum bilgisi yalnızca
+      uygulama aktif durumdayken toplanır; uygulama arka plana geçtiğinde silinir.
+    </p>
+    <p>
+      "Hayalet Modu" aktifken konum bilginiz hiç paylaşılmaz ve yakın çevre özelliklerinden
+      görünmezsiniz.
+    </p>
+
+    <h2>5. Yaş Sınırı</h2>
+    <p>
+      Glimpse yalnızca 18 yaş ve üzeri kişilerin kullanımına yöneliktir. Kayıt sırasında
+      doğum tarihi doğrulaması yapılır. 18 yaşından küçük kullanıcıların tespit edilmesi
+      halinde hesap derhal kapatılır.
+    </p>
+
+    <h2>6. Veri Saklama Süreleri</h2>
+    <ul>
+      <li>Fotoğraflı paylaşımlar: 15 dakika (otomatik silinir)</li>
+      <li>Mesajlar: Hesap silinene kadar</li>
+      <li>Profil bilgileri: Hesap silinene kadar</li>
+      <li>İçerik ihlal kayıtları: 2 yıl (yasal zorunluluk)</li>
+    </ul>
+
+    <h2>7. Veri Güvenliği</h2>
+    <p>
+      Tüm veriler Supabase altyapısı üzerinde şifreli olarak saklanır. SSL/TLS şifrelemesi
+      tüm veri iletimlerinde kullanılır. İçerikler yapay zeka tabanlı moderasyon sisteminden
+      geçirilir.
+    </p>
+
+    <h2>8. KVKK Kapsamındaki Haklarınız</h2>
+    <ul>
+      <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme</li>
+      <li>İşlenmişse buna ilişkin bilgi talep etme</li>
+      <li>Verilerin silinmesini talep etme (hesap silme özelliği mevcuttur)</li>
+      <li>Verilerin düzeltilmesini talep etme</li>
+      <li>İşlemeye itiraz etme</li>
+    </ul>
+    <p>
+      Bu haklarınızı kullanmak için:
+      <a href="mailto:helloglimpseint@gmail.com">helloglimpseint@gmail.com</a> adresine e-posta gönderebilirsiniz.
+    </p>
+
+    <h2>9. Üçüncü Taraf Hizmetleri</h2>
+    <ul>
+      <li><strong>Supabase:</strong> Veritabanı ve kimlik doğrulama</li>
+      <li><strong>Expo Push Notifications:</strong> Bildirim altyapısı</li>
+      <li><strong>Railway:</strong> İçerik moderasyon servisi</li>
+    </ul>
+
+    <h2>10. Çocuk Güvenliği</h2>
+    <p>
+      Çocukların cinsel istismarını içeren materyaller (CSAM) kesinlikle yasaktır.
+      Bu tür içerik tespit edildiğinde ilgili veriler silinir, hesap kapatılır ve
+      durum yetkili makamlara bildirilir. Şikayet için:
+      <a href="mailto:helloglimpseint@gmail.com">helloglimpseint@gmail.com</a>
+    </p>
+
+    <h2>11. Politika Değişiklikleri</h2>
+    <p>
+      Bu politikada yapılacak önemli değişiklikler uygulama içi bildirim veya e-posta
+      yoluyla duyurulacaktır.
+    </p>
+
+    <hr>
+    <div class="footer">© 2026 Glimpse · <a href="mailto:helloglimpseint@gmail.com">helloglimpseint@gmail.com</a></div>
+  </div>
+</body>
+</html>
